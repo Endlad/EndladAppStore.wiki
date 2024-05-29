@@ -10,25 +10,13 @@
 ### **Как выложить приложение в таком формате:**
 Создайте папку с  7z файлом сжатого приложения и его данных,а также файлом install.sh и .desktop фала вашего приложения.Пока вы не выложите своё приложение его данные должны храниться в папке по пути /EndladAPPSTORE/
 Файл install.sh должен выглядить так:
-`<html>
-
-<head>
-
-
-	<meta http-equiv=»content-type» content=»text/html; charset=Windows-1251″>
-
-</head>
-
-<body text=»green»>
-</body>
-<p>su
+`su
 cd /EndladAPPSTORE/InstallApps
 mkdir {Ваше приложение}
 cd /tmp/7z
 7z x /EndladAPPSTORE/{Ваше приложение}/{Ваше приложение}.7z -o"/EndladAPPSTORE/InstallApps/{Ваше приложение}"
 cd ⁓/Desktop
-cp /EndladAPPSTORE/{Ваше приложение}.desktop
-</html>`
+cp /EndladAPPSTORE/{Ваше приложение}.desktop`
 Всё готово.
 Удачи в разработке! ;)
 
